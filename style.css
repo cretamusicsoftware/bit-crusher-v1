@@ -1,0 +1,32 @@
+:root {
+    --hazard: #facc15;
+    --metal: #262626;
+    --led-red: #ef4444;
+}
+
+body { background: #0a0a0a; color: #d4d4d4; font-family: 'JetBrains Mono', monospace; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+
+.rack-unit { 
+    width: 500px; background: #171717; border: 2px solid #404040; border-radius: 4px;
+    padding: 20px; box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+}
+
+.faceplate { border: 1px solid #262626; padding: 20px; background: linear-gradient(180deg, #1f1f1f, #171717); }
+
+.model { font-size: 1.2rem; font-weight: 900; color: #fff; }
+.model span { color: var(--hazard); }
+.warning { font-size: 8px; color: var(--led-red); letter-spacing: 2px; }
+
+.knob-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 40px 0; }
+.knob-cell { text-align: center; }
+.knob-cell label { font-size: 9px; color: #737373; display: block; margin-bottom: 10px; }
+
+.val { font-size: 12px; margin-top: 10px; color: var(--hazard); }
+
+#scope { width: 100%; height: 80px; background: #000; border: 1px solid #333; margin-top: 20px; }
+
+#play-btn { 
+    width: 100%; padding: 15px; background: #404040; border: none; color: white;
+    font-weight: bold; cursor: pointer; transition: 0.2s;
+}
+#play-btn.on { background: var(--led-red); box-shadow: 0 0 15px var(--led-red); }
